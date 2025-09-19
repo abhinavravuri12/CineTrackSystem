@@ -1,0 +1,6 @@
+@CineTrackSystem_HostAddress = http://localhost:5078
+
+GET {{CineTrackSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
